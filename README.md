@@ -29,15 +29,16 @@ Micro-dynamics of Speech Acts and a Critical History of Concept Formation
 
 ## 構成
 
+作業の単位は**論点**である。章立ては論点の検討が進んでから組み立てる。
+
 | パス | 内容 |
 |---|---|
-| [`paper/`](paper/) | 論文本体（章ごとのMarkdown、pandoc形式の引用 `[@key]`） |
-| [`paper/00_outline.md`](paper/00_outline.md) | 全体構成と各章の論点 |
-| [`bibliography/references.bib`](bibliography/references.bib) | BibTeX書誌データベース |
-| [`bibliography/annotated_bibliography.md`](bibliography/annotated_bibliography.md) | 公開（OA）論文の注釈付き書誌：テーマ別・リンク付き |
-| [`bibliography/primary_texts.md`](bibliography/primary_texts.md) | 古典・一次文献（多くは非OA）の一覧 |
-| [`notes/`](notes/) | 研究ノート：系譜図、概念マップ、未解決の論点、下敷きとする先行研究の要約 |
-| [`scripts/build.sh`](scripts/build.sh) | pandocで論文をHTML/PDFに組版するスクリプト |
+| [`topics/`](topics/) | **論点ファイル（主たる作業単位）**。論点ごとに問い・スコープ・原著の理解・LLMへの当てはめ・反論・暫定結論を書く。T01〜T24 |
+| [`readings/`](readings/) | **原著ノート**。オースティン、サール、グライス、ストローソン、ハーバーマス、アーペル、デリダ、ルーマン、ブランダム、岡本・熊野の構成と中心概念、頁照合の状況 |
+| [`bibliography/`](bibliography/) | 書誌（BibTeX）、公開論文の注釈付き書誌、古典一次文献リスト |
+| [`notes/`](notes/) | 系譜図、未解決の論点、先行研究（基礎論点）の論点要約、事例研究プロトコル |
+| [`drafts/v2-chapters/`](drafts/v2-chapters/) | 第2版までの章原稿（素材として保存。各論点から参照） |
+| [`scripts/build.sh`](scripts/build.sh) | 章原稿を pandoc で組版するスクリプト |
 
 ## ビルド
 
@@ -69,6 +70,9 @@ pandoc 3.x と `--citeproc` を使用。
 - [x] 全体構成
 - [x] 初稿（全章）
 - [x] 第2版：古典体系の検証を主軸に再構成（第I部新設、全11章）
+- [x] 作業単位を論点（topics/）に切り替え、原著ノート（readings/）を新設
+- [ ] 各論点を 🟩（暫定結論）まで進める
+- [ ] 原著の頁照合
 - [ ] 文献の精読と引用ページの付与
 - [ ] 日本語文献の拡充（J-STAGE、紀要類）
 - [ ] 事例分析（対話ログの言語行為論的分析）の追加

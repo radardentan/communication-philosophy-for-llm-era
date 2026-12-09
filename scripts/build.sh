@@ -11,25 +11,25 @@ TARGET="${1:-html}"
 
 # Chapters in order (00_outline.md is a working document and is excluded).
 CHAPTERS=(
-  "$ROOT/paper/01_introduction.md"
-  "$ROOT/paper/01a_part1.md"
-  "$ROOT/paper/02_speech_act_classics.md"
-  "$ROOT/paper/03_habermas_system.md"
-  "$ROOT/paper/04_apel_and_the_hearer.md"
-  "$ROOT/paper/05_genesis_of_communication.md"
-  "$ROOT/paper/06_critical_genealogies.md"
-  "$ROOT/paper/06a_part2.md"
-  "$ROOT/paper/07_micro_dynamics.md"
-  "$ROOT/paper/08_concept_formation.md"
-  "$ROOT/paper/09_public_sphere.md"
-  "$ROOT/paper/10_reconstruction.md"
-  "$ROOT/paper/11_conclusion.md"
-  "$ROOT/paper/99_references.md"
+  "$ROOT/drafts/v2-chapters/01_introduction.md"
+  "$ROOT/drafts/v2-chapters/01a_part1.md"
+  "$ROOT/drafts/v2-chapters/02_speech_act_classics.md"
+  "$ROOT/drafts/v2-chapters/03_habermas_system.md"
+  "$ROOT/drafts/v2-chapters/04_apel_and_the_hearer.md"
+  "$ROOT/drafts/v2-chapters/05_genesis_of_communication.md"
+  "$ROOT/drafts/v2-chapters/06_critical_genealogies.md"
+  "$ROOT/drafts/v2-chapters/06a_part2.md"
+  "$ROOT/drafts/v2-chapters/07_micro_dynamics.md"
+  "$ROOT/drafts/v2-chapters/08_concept_formation.md"
+  "$ROOT/drafts/v2-chapters/09_public_sphere.md"
+  "$ROOT/drafts/v2-chapters/10_reconstruction.md"
+  "$ROOT/drafts/v2-chapters/11_conclusion.md"
+  "$ROOT/drafts/v2-chapters/99_references.md"
 )
 
 COMMON=(
   --citeproc
-  --metadata-file="$ROOT/paper/metadata.yaml"
+  --metadata-file="$ROOT/drafts/v2-chapters/metadata.yaml"
   --bibliography="$ROOT/bibliography/references.bib"
   --number-sections
   --toc
