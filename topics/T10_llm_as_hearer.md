@@ -3,7 +3,7 @@
 - **状態**：🟧 検討中
 - **関連論点**：T09、T18、T24
 - **原著ノート**：[`habermas_tkh.md`](../readings/habermas_tkh.md)（ゼミの水の例）
-- **基礎論点**：第3章（聞き手の応答の自律性）
+- **基礎論点**：[`notes/foundations.md`](../notes/foundations.md) §3（聞き手の応答の自律性）
 - **文献**：`sharma2024sycophancy`
 
 ## 1. 問い

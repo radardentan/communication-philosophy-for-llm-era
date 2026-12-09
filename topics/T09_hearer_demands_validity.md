@@ -3,7 +3,7 @@
 - **状態**：🟧 検討中（本プロジェクトの中核論点）
 - **関連論点**：T02、T06、T07、T10、T11、T14
 - **原著ノート**：[`habermas_tkh.md`](../readings/habermas_tkh.md)、[`apel.md`](../readings/apel.md)、[`brandom_mie.md`](../readings/brandom_mie.md)、[`luhmann.md`](../readings/luhmann.md)
-- **基礎論点**：第3章第2節（妥当要求を提示する主体は誰か）
+- **基礎論点**：[`notes/foundations.md`](../notes/foundations.md) §3（妥当要求を提示する主体は誰か）
 - **文献**：`fenoglio2026asymmetric`, `butlin2025assertion`, `sharma2024sycophancy`
 - **素材（旧章稿）**：`drafts/v2-chapters/04_apel_and_the_hearer.md`
 

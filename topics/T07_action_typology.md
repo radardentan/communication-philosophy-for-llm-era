@@ -4,7 +4,7 @@
 - **関連論点**：T06、T08、T09、T18
 - **原著ノート**：[`habermas_tkh.md`](../readings/habermas_tkh.md)、[`apel.md`](../readings/apel.md)
 - **文献**：`iwao2017distorted`, `shanahan2023roleplay`, `monti2026discourse`, `martineau2026colonialist`
-- **基礎論点**：第2章（公然たる戦略的行為の問題）
+- **基礎論点**：[`notes/foundations.md`](../notes/foundations.md) §2（公然たる戦略的行為の問題）
 - **素材（旧章稿）**：`drafts/v2-chapters/03_habermas_system.md` §行為類型論
 
 ## 1. 問い
