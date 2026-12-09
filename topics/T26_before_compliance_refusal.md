@@ -3,7 +3,7 @@
 - **状態**：🟧 検討中
 - **関連論点**：T01（不発／濫用）、T02（受け取り）、T06（妥当性要求と償還）、T07（行為類型論）、T09（聞き手が求める妥当性要求）、T11（継続・中断）、T13（社会的ゲーム）、T14（意図の事後的付与）、T15（反復可能性）、T22（概念形成）、T25（拘束力の源泉）
 - **原著ノート**：[`austin_htdtw.md`](../readings/austin_htdtw.md)、[`habermas_tkh.md`](../readings/habermas_tkh.md)、[`derrida_sec.md`](../readings/derrida_sec.md)、[`luhmann.md`](../readings/luhmann.md)、[`binding_force_lineage.md`](../readings/binding_force_lineage.md)、基礎論点 §3・§4（[`../notes/foundations.md`](../notes/foundations.md)）
-- **事例**：[`../notes/cases/ocha.md`](../notes/cases/ocha.md)（「おい、お茶。」）
+- **事例**：[`../notes/cases/ocha.md`](../notes/cases/ocha.md)（「おい、お茶。」）、形式化と比較は [`ocha_formal.md`](../notes/cases/ocha_formal.md)
 
 ## 1. 問い
 
