@@ -30,4 +30,5 @@
 | [`derrida_sec.md`](derrida_sec.md) | Derrida, "Signature Event Context" と Searle との論争 | 見取り図 |
 | [`luhmann.md`](luhmann.md) | Luhmann, *Soziale Systeme* (1984) 第4章ほか | 見取り図 |
 | [`brandom_mie.md`](brandom_mie.md) | Brandom, *Making It Explicit* (1994) | 見取り図 |
+| [`binding_force_lineage.md`](binding_force_lineage.md) | 系譜ノート：発語内行為の拘束力の源泉（Austin → Searle → Habermas/Apel → Brandom → Sbisà, Kukla & Lance, Geurts） | 見取り図（書誌確認済） |
 | [`okamoto_kumano.md`](okamoto_kumano.md) | 岡本夏木『ことばと発達』、熊野純彦「ことばが生まれる場へ」 | 見取り図（要原典） |

@@ -330,6 +330,21 @@
   - 所在：東京大学社会学研究室アーカイブ　OA状態：✅
   - 要点：語用論の共有知識のパラドックスにコミュニケーション的行為の理論を適用。
 
+## 10. 発語内行為の拘束力の系譜
+
+詳細は [`../readings/binding_force_lineage.md`](../readings/binding_force_lineage.md)、検討は `topics/T25_binding_force.md`。書誌は 2026-12-09 に確認。
+
+- **Searle (1964) "How to Derive 'Ought' from 'Is'"** `[@searle1964ought]`：*Phil. Review* 73(1), 43–58, DOI 10.2307/2183201。約束という事実から義務を導く。
+- **Searle (1995, 2010)** `[@searle1995construction; @searle2010making]`；OA要約 `[@searle_humansocial]`：地位機能宣言と義務論的な力。
+- **Bach & Harnish (1979)** `[@bach1979linguistic]`：伝達意図による言語行為論。
+- **Sbisà (2001, 2009, 2014)** `[@sbisa2001illocutionary; @sbisa2009uptake; @sbisa2014austinian]`：慣習的効果と受け取り、義務的状態。2009・2014は OA ✅。
+- **Blanco Salgueiro「Uptake: ¿entender o aceptar?」** `[@blancosalgueiro_uptake]`：理解としての受け取り／受諾としての受け取り。OA ✅（書誌🔶）。
+- **Kukla & Lance (2009)** `[@kukla2009yo]`：非平叙的言語行為と二人称的語用論。
+- **MacFarlane (2011)** `[@macfarlane2011assertion]`；**Shapiro** `[@shapiro_commitment]`（著者公開版 ✅）：主張のコミットメント説。
+- **Williamson (1996, 2000)** `[@williamson1996knowing; @williamson2000knowledge]`：主張の知識規範。
+- **Geurts (2019)** `[@geurts2019commitment]`；**Rakoczy & Behne (2019)** `[@rakoczy2019commitment]`：コミットメント共有としてのコミュニケーションと、その発達的評価。
+- **Roman (2016) "Habermas, lecteur de J. L. Austin"** `[@roman2016habermas]`：*Philosophiques* 43(2), 441–464, Érudit。ハーバーマスによる発語内／発語媒介の読み替えの検討。
+
 ## 8. 今後収集すべきもの（ToDo）
 
 - Gunkel (2026) "The différance engine: Large language models and poststructuralism", *AI & Society* 41.

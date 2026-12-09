@@ -5,6 +5,11 @@
 - John R. Searle, *Speech Acts: An Essay in the Philosophy of Language*, Cambridge UP, 1969. 邦訳『言語行為――言語哲学への試論』坂本百大・土屋俊訳、勁草書房（1986）🔶
 - 関連：Searle, "A Taxonomy of Illocutionary Acts" (1975), in *Expression and Meaning* (1979)；Searle, "Reiterating the Differences: A Reply to Derrida" (1977)；Searle, "Minds, Brains, and Programs" (1980)。
 
+## 1b. 拘束力に関わる後年の著作
+
+- "How to Derive 'Ought' from 'Is'," *Philosophical Review* 73(1), 1964, pp. 43–58（改訂版が *Speech Acts* 第8章）。
+- *The Construction of Social Reality*（1995）、*Making the Social World*（OUP, 2010）：地位機能宣言と義務論的な力。系譜は [`binding_force_lineage.md`](binding_force_lineage.md)。
+
 ## 2. 構成（*Speech Acts*）
 
 | 章 | 内容 |

@@ -21,6 +21,7 @@
 | [T03](T03_searle_essential_condition.md) | サールの構成的規則と本質条件の「みなし」 | Searle | 🟥 |
 | [T04](T04_grice_split.md) | グライス：話し手の意味と協調原理の分岐 | Grice | 🟧 |
 | [T05](T05_convention_intention_agents.md) | 慣習的行為と意図的行為：エージェント化するLLM | Strawson | 🟥 |
+| [T25](T25_binding_force.md) | 拘束力の源泉の系譜とLLM（オースティン、サールからスビザ、Geurts まで） | 系譜ノート | 🟧 |
 
 ### B. ハーバーマスの体系とLLM
 
