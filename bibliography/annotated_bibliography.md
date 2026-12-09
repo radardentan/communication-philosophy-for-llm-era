@@ -255,6 +255,81 @@
   - 要点：ハーバーマスの理論を言語活動の分析枠組みとして否定した森美智代の批判の妥当性を検討。
   - 使いどころ：第5章・第10章（教育への含意）。
 
+## 9. 基礎論点（基礎論点）の独自の観点に関わる文献
+
+基礎論点の論点（`notes/foundations.md`）について、近い議論をしている先行研究。基礎論点の独自性を主張するうえで、まず参照・差異化すべきもの。
+
+### 9.1 公然たる戦略的行為と「寄生」テーゼの揺らぎ（→ T07）
+
+- **（著者名要確認）(1992) "Zur Kategorisierbarkeit „verdeckt" und „offen strategischen Sprachgebrauchs". Das Parasitismusargument von Jürgen Habermas"** `[@parasitism1992]`
+  - 所在：*Journal for General Philosophy of Science* 23(2)、PhilPapers 記録あり　OA状態：🔶（PhilPapers の著者表示は Habermas だが誤記の可能性）
+  - 要点：単純命令（脅迫など）の扱いに、論理的には規範的要求を欠く「非社会的」行為としながら、社会学的には社会的行為の「連続体」に配置するという矛盾が残ると論じる。
+  - 使いどころ：基礎論点の「公然たる戦略的行為の揺らぎ」とほぼ同じ指摘。差異化が必要。
+
+- **Skjei (1985) と Habermas "Reply to Skjei" (1985)**；**Habermas (1996/1998) "Some Further Clarifications of the Concept of Communicative Rationality"** `[@skjei1985comment; @habermas1985reply; @habermas1996further]`
+  - 所在：*Inquiry* 28；*On the Pragmatics of Communication*, MIT Press　OA状態：🔶
+  - 要点：発語内／発語媒介、戦略的行為の位置づけをめぐる論争と、ハーバーマス自身による後年の修正。
+  - 使いどころ：T07 の原著として、TKH・ND より後のハーバーマスの立場を確認する。
+
+- **藤澤賢一郎 (1984)「コミュニケーション的行為論の根本概念（上）（中）」** `[@fujisawa1984a; @fujisawa1984b]`
+  - 所在：大阪大学リポジトリ（上：人間科学部紀要10、中：年報人間科学5）　OA状態：✅
+  - 要点：『ポスト形而上学の思想』の訳者による研究ノート。了解の二水準（意味の理解と妥当性要求の受諾／拒否）を整理し、ハーバーマスが戦略的行為を過小評価していること、実践上は戦略的行為とコミュニケーション的行為の境界がしばしば曖昧であることを指摘する。
+  - 使いどころ：日本語での直接の先行研究。T07・T08。
+
+- **Culler (1985)、Tugendhat (1985)** `[@culler1985communicative; @tugendhat1985habermas]`
+  - 所在：*New German Critique* 35；*Social Action*（Reidel）　OA状態：🔶
+  - 使いどころ：初期の英語圏からの批判として T07 で参照。
+
+### 9.2 戦略的交渉からの移行、教育と戦略的行為（→ T08・T24）
+
+- **Shiakides (2010) Cardiff 大学博士論文** `[@shiakides2010]`
+  - 所在：<https://orca.cardiff.ac.uk/id/eprint/54126/1/U516663.pdf>　OA状態：✅（題目🔶）
+  - 要点：ハーバーマスの枠組みでは家族生活・教育・政治が意図に反して戦略的行為の側に委ねられてしまうと指摘し、「コミュニケーション的交渉」を軸とする実践的合理性を提案。
+  - 使いどころ：アーペルの戦略的交渉論（T08）と教育論（T24）の両方に近い。
+
+- **Cometti (1992) "Habermas, Apel et les apories de la communication"** `[@cometti1992apories]`
+  - 所在：*Philosophiques* 19(1)、Érudit　OA状態：✅
+  - 使いどころ：アーペル＝ハーバーマス論争の整理（T08）。
+
+- **エルカース（Oelkers）の批判**（原典未入手）
+  - 要点（二次的紹介による）：教師と子どもの非対称を前提する教育的行為は、対等性を前提するコミュニケーション的行為と相容れない。
+  - 使いどころ：T24。原典を特定する。
+
+### 9.3 聞き手の側から／事後的解釈（→ T09）
+
+- **Sacks, Schegloff & Jefferson (1974) と会話分析の「次ターン証明手続き」** `[@sacks1974simplest]`
+  - 要点：あるターンが何をしているかを、次の話者の応答に基づいて分析する。これは話し手が実際に意図したことを証明する方法ではない。
+  - 使いどころ：基礎論点の「事後的解釈」テーゼに最も近い方法論。T09 の事例研究プロトコルの理論的裏づけ。T11（ターン交替と継続）にも。
+
+### 9.4 発生論・相互性・共同注意（→ T13・T14）
+
+- **Bianchin (2015) "From Joint Attention to Communicative Action"** `[@bianchin2015joint]`
+  - 所在：*Philosophy & Social Criticism* 41(6)；PhilArchive 記録　OA状態：🔶
+  - 要点：トマセロの社会的認知研究に照らして、コミュニケーション的行為の理論には修正が必要だが中核は影響を受けないと論じる。
+
+- **Tomasello et al. (2005) "Understanding and Sharing Intentions"** `[@tomasello2005understanding]`
+  - 所在：MPI-EVA 公開PDF　OA状態：✅
+  - 要点：共有意図性（共同注意・共同意図）は生後数年をかけて徐々に発達する。熊野の「相互の注視」と接続。
+
+- **Corchia「The Uses of Mead in Habermas' Social Theory」** `[@corchia_mead]`
+  - 所在：PhilArchive　OA状態：✅（掲載誌🔶）
+  - 要点：ハーバーマスのミードへの関心が TKH よりずっと前から始まっていたことを示す。藤井・高橋と併読。
+
+- **KIT（カールスルーエ工科大学）公開論文：ヴィゴツキーとハーバーマス＝トマセロ論争**（著者・書誌🔶）
+  - 所在：<https://publikationen.bibliothek.kit.edu/1000166053/179001637>
+
+### 9.5 社会的ゲームと交話（→ T13）
+
+- **Malinowski (1923) "The Problem of Meaning in Primitive Languages"**（交話的交感 phatic communion）`[@malinowski1923problem]`；**Zuckerman「Phatic, the: Communication and Communion」** `[@zuckerman_phatic]`
+  - 要点：情報の伝達ではなく人の結びつきを作るための発話。基礎論点の「社会的ゲーム」「やりとりそのものへの欲求」の古典的対応物。
+  - 使いどころ：LLMとの「とりとめのない会話」（交話）の位置づけ。
+
+### 9.6 その他（日本語）
+
+- **岡野一郎 (1993)「コミュニケーション的行為と共有知識」『ソシオロゴス』17** `[@okano1993shared]`
+  - 所在：東京大学社会学研究室アーカイブ　OA状態：✅
+  - 要点：語用論の共有知識のパラドックスにコミュニケーション的行為の理論を適用。
+
 ## 8. 今後収集すべきもの（ToDo）
 
 - Gunkel (2026) "The différance engine: Large language models and poststructuralism", *AI & Society* 41.

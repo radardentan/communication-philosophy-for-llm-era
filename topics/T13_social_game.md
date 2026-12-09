@@ -35,3 +35,9 @@ LLMは社会的ゲームの欲求を効率よく満たし、誇張的反復に�
 - [ ] 熊野 1996 の成立条件を原文で確認
 - [ ] トマセロの共同注意論を readings に追加
 - [ ] 承認論（ホネット、藤井 2003）との接続
+
+## 関連文献（追加）
+
+- `malinowski1923problem`, `zuckerman_phatic`：交話的交感。情報伝達ではなく結びつきのための発話。
+- `tomasello2005understanding`, `bianchin2015joint`：共同注意・共有意図性と、コミュニケーション的行為の理論との接続。
+- `corchia_mead`, `fujii_takahashi_process`：ハーバーマスにおけるミードと相互性。

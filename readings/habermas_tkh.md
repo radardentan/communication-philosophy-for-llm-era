@@ -61,3 +61,7 @@
 - 四つの行為概念の世界関係の表（TKH 上 🔶）
 - 「体系的に歪められたコミュニケーション」の記述箇所（TKH 中 🔶、「コミュニケーション病理の考察」🔶）
 - 原語：verständigungsorientiert / erfolgsorientiert、offen strategisch / verdeckt strategisch、Lebenswelt / System、Kolonialisierung
+
+## 追記：後年の修正
+
+- Habermas, "Reply to Skjei" (1985) と "Some Further Clarifications of the Concept of Communicative Rationality" (1996; *On the Pragmatics of Communication*, 1998, pp. 307–342) で、発語内／発語媒介と戦略的行為の位置づけが補足・修正されている。T07 の検討ではこれらを TKH・ND と突き合わせる（🔶 未読）。
