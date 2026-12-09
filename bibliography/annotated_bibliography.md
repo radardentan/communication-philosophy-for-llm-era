@@ -345,6 +345,20 @@
 - **Geurts (2019)** `[@geurts2019commitment]`；**Rakoczy & Behne (2019)** `[@rakoczy2019commitment]`：コミットメント共有としてのコミュニケーションと、その発達的評価。
 - **Roman (2016) "Habermas, lecteur de J. L. Austin"** `[@roman2016habermas]`：*Philosophiques* 43(2), 441–464, Érudit。ハーバーマスによる発語内／発語媒介の読み替えの検討。
 
+## 11. 従うことと従わないことの手前（T26）
+
+検討は `topics/T26_before_compliance_refusal.md`、事例は `notes/cases/ocha.md`。Spitz と Ide は 2026-12-09 に書誌を確認。その他は標準的な版の書誌で、頁は未照合（🔶）。
+
+- **Searle (1983) *Intentionality*** `[@searle1983intentionality]`：第5章「背景」。志向状態を機能させる前志向的能力。
+- **Spitz (1957) *No and Yes*** `[@spitz1957noyes]`：首を振る「ノー」を最初の抽象的概念として論じる。拒否の発達的起源。
+- **Bourdieu (1972/1977)** `[@bourdieu1972esquisse]`：ハビトゥスとドクサ、正統と異端。
+- **Gadamer (1960)** `[@gadamer1960wahrheit]`：理解の条件としての先入見。
+- **Althusser (1970)** `[@althusser1970ideologie]`：呼びかけによる主体化。
+- **Garfinkel (1967)** `[@garfinkel1967studies]`：自明視された背景期待と違背実験。
+- **Pomerantz (1984)** `[@pomerantz1984agreeing]`：好まれる応答／好まれない応答の形。拒否のコスト。
+- **Brown & Levinson (1987)** `[@brown1987politeness]`、**Ide (1989)** `[@ide1989formal]`：戦略としてのポライトネスと「わきまえ」。
+- 既出：Wittgenstein `[@wittgenstein1953pu]`、Butler `[@butler1997excitable]`、Fricker `[@fricker2007epistemic]`、Langton `[@langton1993speech]`、Habermas `[@habermas1988nachmetaphysisches]`、Jakesch et al. `[@jakesch2023cowriting]`。
+
 ## 8. 今後収集すべきもの（ToDo）
 
 - Gunkel (2026) "The différance engine: Large language models and poststructuralism", *AI & Society* 41.
